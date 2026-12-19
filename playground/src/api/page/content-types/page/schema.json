@@ -1,0 +1,26 @@
+{
+  "kind": "collectionType",
+  "collectionName": "pages",
+  "info": {
+    "singularName": "page",
+    "pluralName": "pages",
+    "displayName": "Page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "content": {
+      "type": "dynamiczone",
+      "components": ["content.heading", "content.paragraph"]
+    },
+    "extraContent": {
+      "type": "dynamiczone",
+      "components": ["content.heading", "content.paragraph"]
+    }
+  }
+}

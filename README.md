@@ -58,7 +58,7 @@ type Config = {
 
 ```typescript
 // config/plugins.ts
-import type { Config as TableOfContentConfig } from 'strapi-plugin-table-of-content/dist/server/src/config'
+import type { Config as TableOfContentConfig } from 'strapi-plugin-table-of-content/strapi-server'
 
 export default () => ({
   'table-of-content': {
@@ -118,6 +118,12 @@ pnpm install --frozen-lockfile
 
 Mise installs Node 22 and enables Corepack, which selects the pnpm version declared in `package.json`.
 
+### Local playground
+
+The private Strapi app in `playground/` uses the local plugin, SQLite, and the root pnpm install. Follow the [playground setup](playground/README.md), then run `pnpm playground:dev` and open <http://127.0.0.1:1337/admin>. Plugin source edits rebuild the plugin and restart the app.
+
+### Checks
+
 ```sh
 pnpm typecheck:front
 pnpm typecheck:back
@@ -127,4 +133,4 @@ pnpm build
 pnpm verify
 ```
 
-Pull requests and releases share CI: setup, parallel typecheck/lint/test jobs, then build and verify. The release job installs dependencies, builds, verifies, and publishes as before.
+Pull requests and releases share CI. It runs the plugin checks and builds, typechecks, and smoke-tests the playground.

@@ -1,0 +1,18 @@
+{
+  "collectionName": "components_content_headings",
+  "info": {
+    "displayName": "Heading"
+  },
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    },
+    "level": {
+      "type": "integer",
+      "default": 1,
+      "min": 0,
+      "required": true
+    }
+  }
+}
