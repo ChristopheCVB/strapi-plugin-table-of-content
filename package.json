@@ -77,7 +77,6 @@
     "@strapi/content-manager": "catalog:",
     "@strapi/design-system": "catalog:",
     "@strapi/icons": "catalog:",
-    "react-intl": "^7.1.14",
     "zod": "^4.4.3"
   },
   "devDependencies": {
