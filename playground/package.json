@@ -1,0 +1,26 @@
+{
+  "name": "table-of-content-playground",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "develop": "strapi develop --no-install-deps",
+    "build": "strapi build",
+    "start": "strapi start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@strapi/strapi": "catalog:",
+    "better-sqlite3": "catalog:",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.30.6",
+    "strapi-plugin-table-of-content": "workspace:*",
+    "styled-components": "6.7.0"
+  },
+  "devDependencies": {
+    "@strapi/typescript-utils": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "typescript": "catalog:"
+  }
+}
