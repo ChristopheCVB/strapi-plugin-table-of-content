@@ -116,7 +116,7 @@ mise install
 pnpm install --frozen-lockfile
 ```
 
-Mise installs Node 22 and enables Corepack, which selects the pnpm version declared in `package.json`.
+Mise reads the Node 22.24.0 development pin from `devEngines.runtime` in `package.json` and enables Corepack to use the pinned pnpm version. The plugin requires Node 22.19.0 or later at runtime, matching the requirements of the resolved Strapi 5.67.0 dependency graph.
 
 ### Local playground
 
@@ -131,6 +131,17 @@ pnpm lint
 pnpm test --run
 pnpm build
 pnpm verify
+pnpm --dir playground build
+pnpm typecheck:playground
+pnpm playground:smoke
 ```
 
-Pull requests and releases share CI. It runs the plugin checks and builds, typechecks, and smoke-tests the playground.
+Pull requests and releases share CI. After setup, lint, typechecks, and server tests run in parallel. The build job then builds and verifies the plugin and uses that build to build, type-check, and smoke-test the playground. The final `ci / validate` check requires every job to succeed.
+
+The npm release workflow runs on a published GitHub release or a manual dispatch from a tag. After CI passes, it installs tools and dependencies with the mise and pnpm caches disabled, downloads the verified plugin build, and publishes to the npm registry using trusted publishing. The npm trusted publisher must be configured for this repository and the `release.yaml` workflow.
+
+To check the npm package locally after building and verifying it, run:
+
+```sh
+pnpm publish --dry-run --access public --no-git-checks --registry https://registry.npmjs.org
+```
