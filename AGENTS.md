@@ -12,7 +12,7 @@ This TypeScript plugin adds a table of content to the Strapi v5 content editor.
 
 ## Build, Test, and Development Commands
 
-Use Node 22 via `mise.toml` and the pnpm version pinned in `package.json`. Initial setup:
+Mise reads the Node development version from `devEngines.runtime` in `package.json` and enables Corepack to use the pinned pnpm version. With mise activated in your shell:
 
 ```sh
 mise trust
@@ -39,7 +39,7 @@ Vitest runs in Node and discovers `server/src/__tests__/**/*.test.ts`. Use `desc
 
 ## Commit & Pull Request Guidelines
 
-History follows Conventional Commits, such as `fix(ci): use mise and run checks in parallel` and `chore(deps): update dependencies`. Use a concise imperative subject and relevant scope. Target `main`; describe the behavior change, link relevant issues, report validation, and include screenshots for UI changes. Before requesting review, run typechecks, lint, tests, build, and package verification, matching CI.
+History follows Conventional Commits, such as `fix(ci): use mise and run checks in parallel` and `chore(deps): update dependencies`. Use a concise imperative subject and relevant scope. Target `main`, describe the behavior change, link relevant issues, report validation, and include screenshots for UI changes. Before requesting review, run the plugin and playground checks documented in the README. Run actionlint when changing workflows.
 
 ## Agent skills
 
