@@ -116,7 +116,7 @@ mise install
 pnpm install --frozen-lockfile
 ```
 
-Mise reads the Node 22.24.0 development pin from `devEngines.runtime` in `package.json` and enables Corepack to use the pinned pnpm version. The plugin requires Node 22.19.0 or later at runtime, matching the requirements of the resolved Strapi 5.67.0 dependency graph.
+Local development and CI use Node 22.24.0. Mise reads the pin from `devEngines.runtime` in `package.json` and enables Corepack to use the pinned pnpm version. The published plugin declares Node `>=22.0.0`. Your Strapi application's dependencies may require a newer Node version.
 
 ### Local playground
 
