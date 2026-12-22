@@ -88,7 +88,7 @@
     "@types/koa": "^2.15.0",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
-    "@vitest/coverage-v8": "^4.1.10",
+    "@vitest/coverage-v8": "^5.1.2",
     "better-sqlite3": "catalog:",
     "eslint": "^10.6.0",
     "globals": "^17.7.0",
