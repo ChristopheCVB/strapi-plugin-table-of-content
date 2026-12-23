@@ -1,5 +1,18 @@
 # Changelog
 
+## [1.1.7](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/compare/v1.1.6...v1.1.7) (2026-12-23)
+
+
+### Bug Fixes
+
+* **ci:** use mise and run checks in parallel ([#161](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/issues/161)) ([bfd92e6](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/commit/bfd92e6da90401dc059734dffa00471db0f0bf24))
+* **ci:** use mise for npm releases ([#176](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/issues/176)) ([77d0e64](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/commit/77d0e641764acc5e3c45df86fc6440084e8893ea))
+* **deps:** bump the npm-minor-patch group across 1 directory with 8 updates ([#160](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/issues/160)) ([2ac43a7](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/commit/2ac43a7f4a62f56a375e9b512d4726598e30fd61))
+* **deps:** bump the npm-minor-patch group across 1 directory with 9 updates ([#169](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/issues/169)) ([acc413e](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/commit/acc413e4d3503aab56124af4f909bfbb5ee723c0))
+* **deps:** remove unused react-intl ([#174](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/issues/174)) ([9ae8b02](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/commit/9ae8b027851af42b3bf77146ac653f12c1dca225))
+* **package:** restore Node 22 compatibility range ([#177](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/issues/177)) ([d68b0ad](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/commit/d68b0ad64065330e306d9021f331e325124822da))
+* Update dependabot prefixes ([119defe](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/commit/119defe09cacc183f74ca5b6e818f4fa1aa714e1))
+
 ## [1.1.6](https://github.com/ChristopheCVB/strapi-plugin-table-of-content/compare/v1.1.5...v1.1.6) (2026-07-09)
 
 
