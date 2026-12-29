@@ -3,8 +3,8 @@ packages:
 
 catalog:
   '@strapi/content-manager': 5.67.0
-  '@strapi/design-system': 2.6.0
-  '@strapi/icons': 2.6.0
+  '@strapi/design-system': 2.7.0
+  '@strapi/icons': 2.7.0
   '@strapi/sdk-plugin': 6.1.1
   '@strapi/strapi': 5.67.0
   '@strapi/typescript-utils': 5.67.0
@@ -19,3 +19,6 @@ allowBuilds:
   core-js-pure: true
   esbuild: true
   sharp: true
+
+overrides:
+  'debug@4.3.4': 4.4.3
