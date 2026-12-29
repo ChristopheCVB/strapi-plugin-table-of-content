@@ -38,3 +38,5 @@ pnpm playground:start      # Serve the built app
 The smoke check verifies plugin configuration, the Page schema, and HTTP responses from Strapi and the built admin. Use Content Manager to check rendering and navigation in the browser.
 
 The pnpm catalog in `pnpm-workspace.yaml` keeps the root and playground on the same Strapi and SQLite versions. Keep the React, React DOM, React Router and styled-components versions in both manifests in sync. Strapi's CLI checks those four entries as semver strings directly in the playground manifest.
+
+See [why the plugin and playground share a Strapi installation](../docs/playground-dependencies.md).

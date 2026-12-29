@@ -19,3 +19,6 @@ allowBuilds:
   core-js-pure: true
   esbuild: true
   sharp: true
+
+overrides:
+  'debug@4.3.4': 4.4.3
