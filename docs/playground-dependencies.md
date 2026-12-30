@@ -13,6 +13,9 @@ plugin's dependency graph resolved `debug@4.3.4` and the playground's resolved
 `debug@4.4.3`.
 
 The `debug@4.3.4` override in `pnpm-workspace.yaml` resolves those requests to
-`4.4.3` so pnpm shares one Strapi installation. When updating Strapi or its
-dependencies, keep the override until a regenerated lockfile passes
-`pnpm playground:build` and `pnpm playground:smoke` with the override removed.
+`4.4.3` so both projects use the same `debug` version. With Strapi 5.68.0, pnpm
+resolved its optional `supports-color` peer to 5.5.0 in the plugin and 10.2.2
+in the playground. Both projects declare the catalog version of
+`supports-color` as a development dependency to share the same peer resolution.
+After changing these settings, regenerate the lockfile and run
+`pnpm playground:build` and `pnpm playground:smoke`.
