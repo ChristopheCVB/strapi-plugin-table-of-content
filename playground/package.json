@@ -21,6 +21,7 @@
     "@strapi/typescript-utils": "catalog:",
     "@types/react": "catalog:",
     "@types/react-dom": "catalog:",
+    "supports-color": "catalog:",
     "typescript": "catalog:"
   }
 }
